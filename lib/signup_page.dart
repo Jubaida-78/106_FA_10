@@ -22,7 +22,7 @@ class _Signup_PageState extends State<Signup_Page> {
             children: [
               Expanded(flex: 1, child: SizedBox(),),
               Expanded(
-                flex: 5,
+                flex: 6,
                   child: Container(
                     padding: EdgeInsets.all(10),
                     width: double.infinity,
@@ -33,7 +33,7 @@ class _Signup_PageState extends State<Signup_Page> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        SizedBox(height: 40),
+                        SizedBox(height: 20),
                         Text('Get Started',style: TextStyle(color: Colors.deepPurple,fontWeight: FontWeight.bold,fontSize: 24),),
                         SizedBox(height: 20),
                         TextField(

@@ -27,7 +27,7 @@ class _Signin_pageState extends State<Signin_page> {
                 flex: 1,
                   child:SizedBox(height: 10),),
               Expanded(
-                flex: 4,
+                flex: 5,
                   child:Container(
                     padding: EdgeInsets.all(10),
                     width: double.infinity,
@@ -38,15 +38,15 @@ class _Signin_pageState extends State<Signin_page> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        SizedBox(height: 50),
+                        SizedBox(height: 20),
                         Text('Welcome',style: TextStyle(color: Colors.deepPurple,fontSize: 24,fontWeight: FontWeight.bold),),
-                        SizedBox(height: 30),
+                        SizedBox(height: 10),
                         TextField(
                           decoration: InputDecoration(labelText: 'Email',
                               border: OutlineInputBorder(borderRadius: BorderRadius.circular(10),
                                   borderSide: BorderSide(color: Colors.black)),),
                         ),
-                        SizedBox(height: 20),
+                        SizedBox(height: 10),
                         TextField(
                           decoration: InputDecoration(labelText: 'Password',
                           border: OutlineInputBorder(borderRadius: BorderRadius.circular(10),
